@@ -1,0 +1,23 @@
+# Obsidian workspace (device-specific, should not be synced)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian cache
+.obsidian/cache
+
+# Obsidian plugin runtime data (device-specific)
+.obsidian/plugins/*/data.json
+
+# Trash
+.trash/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
